@@ -4,10 +4,17 @@
     <title>Real Estate Syndications Hub</title>
     <link>https://real-estate-syndications-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 08:39:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:20:19 GMT</lastBuildDate>
     <atom:link href="https://real-estate-syndications-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                    <item>
+      <title>📅 Today's Fresh Pick: Real Estate Tax &amp; 1031 Exchange Guild (Reddit)</title>
+      <link>https://www.reddit.com/r/tax/</link>
+      <guid isPermaLink="false">https://real-estate-syndications-hub.netlify.app/#real-estate-syndications-hub-reddit-11-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 07:20:19 GMT</pubDate>
+      <description>Newly verified community added to Real Estate Syndications Hub: Tax shelter strategies, cost segregation studies, 1031 tax-deferred exchanges, and depreciation deductions.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Mortgages &amp; Creative Financing Hub (Reddit)</title>
       <link>https://www.reddit.com/r/Mortgages/</link>
       <guid isPermaLink="false">https://real-estate-syndications-hub.netlify.app/#real-estate-syndications-hub-reddit-10-2026-11-29</guid>
@@ -173,13 +180,6 @@
       <link>https://news.ycombinator.com</link>
       <guid isPermaLink="false">https://real-estate-syndications-hub.netlify.app/#real-estate-syndications-hub-forum-20261006-1-2026-10-31</guid>
       <pubDate>Sat, 31 Oct 2026 06:57:34 GMT</pubDate>
-      <description>Newly verified community added to Real Estate Syndications Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Hacker News Community (Forum)</title>
-      <link>https://news.ycombinator.com</link>
-      <guid isPermaLink="false">https://real-estate-syndications-hub.netlify.app/#real-estate-syndications-hub-forum-20261006-1-2026-10-29</guid>
-      <pubDate>Thu, 29 Oct 2026 06:05:17 GMT</pubDate>
       <description>Newly verified community added to Real Estate Syndications Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
     </item>
   </channel>
