@@ -4,10 +4,17 @@
     <title>Real Estate Syndications Hub</title>
     <link>https://real-estate-syndications-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 07:19:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:05:35 GMT</lastBuildDate>
     <atom:link href="https://real-estate-syndications-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: Business &amp; Real Estate Network (Discord)</title>
+      <link>https://discord.gg/business</link>
+      <guid isPermaLink="false">https://real-estate-syndications-hub.netlify.app/#real-estate-syndications-hub-discord-18-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 06:05:35 GMT</pubDate>
+      <description>Newly verified community added to Real Estate Syndications Hub: Scaling real estate wholesaling operations, cold calling scripts, VA management, and CRM automation.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Finance &amp; Cash Flow Real Estate Hub (Discord)</title>
       <link>https://discord.gg/finance</link>
       <guid isPermaLink="false">https://real-estate-syndications-hub.netlify.app/#real-estate-syndications-hub-discord-17-2026-12-10</guid>
@@ -173,13 +180,6 @@
       <link>https://news.ycombinator.com</link>
       <guid isPermaLink="false">https://real-estate-syndications-hub.netlify.app/#real-estate-syndications-hub-forum-20261006-1-2026-11-09</guid>
       <pubDate>Mon, 09 Nov 2026 06:54:36 GMT</pubDate>
-      <description>Newly verified community added to Real Estate Syndications Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Hacker News Community (Forum)</title>
-      <link>https://news.ycombinator.com</link>
-      <guid isPermaLink="false">https://real-estate-syndications-hub.netlify.app/#real-estate-syndications-hub-forum-20261006-1-2026-11-08</guid>
-      <pubDate>Sun, 08 Nov 2026 06:18:13 GMT</pubDate>
       <description>Newly verified community added to Real Estate Syndications Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
     </item>
   </channel>
